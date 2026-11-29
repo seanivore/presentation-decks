@@ -451,6 +451,10 @@ nav a:hover {
     justify-content: center;
 }
 
+.sfa-grid-pair {
+    grid-template-columns: repeat(2, minmax(280px, 350px));
+}
+
 /* Showcase */
 .showcase {
     margin-top: 80px;
@@ -569,6 +573,10 @@ footer {
     .resources-grid,
     .sfa-grid {
         grid-template-columns: repeat(3, minmax(260px, 300px));
+    }
+
+    .sfa-grid-pair {
+        grid-template-columns: repeat(2, minmax(260px, 300px));
     }
 
     .case-studies-grid {
