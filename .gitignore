@@ -40,3 +40,5 @@ rusty-tags.vi
 # Editor settings and audio session files
 .vscode/
 *.sesx
+.vercel
+.env*
