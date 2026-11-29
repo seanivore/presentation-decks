@@ -5,5 +5,4 @@ baseurl: "/"
 url: "https://presenting.august.style/"
 exclude:
   - README.md
-  - CLAUDE.md
   - vercel.json

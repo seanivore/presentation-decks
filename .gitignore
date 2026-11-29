@@ -42,3 +42,6 @@ rusty-tags.vi
 *.sesx
 .vercel
 .env*
+
+# Private agent notes
+CLAUDE.md
