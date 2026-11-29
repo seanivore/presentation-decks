@@ -1,0 +1,73 @@
+/* Self-hosted Adobe Fonts faces, served from cdn.august.style. Only the faces this site uses. */
+
+@font-face {
+    font-family: "gimlet-text-narrow";
+    src: url("https://cdn.august.style/media/fonts/gimlet-text-narrow/GimletTextNarrow-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "agency-fb";
+    src: url("https://cdn.august.style/media/fonts/agency-fb/AgencyFB-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "sizmo-line";
+    src: url("https://cdn.august.style/media/fonts/sizmo-line/SizmoLinePro-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "utopian";
+    src: url("https://cdn.august.style/media/fonts/utopian/Utopian-TwoBW.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "vinyl";
+    src: url("https://cdn.august.style/media/fonts/vinyl/VinylOT-Oblique.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "vista-sans";
+    src: url("https://cdn.august.style/media/fonts/vista-sans/VistaSansOTCE-LightItalic.woff2") format("woff2");
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "vista-sans";
+    src: url("https://cdn.august.style/media/fonts/vista-sans/VistaSansOTCE-RegItalic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "vista-sans-narrow";
+    src: url("https://cdn.august.style/media/fonts/vista-sans-narrow/VistaSansNarOTCE-Light.woff2") format("woff2");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "vista-sans-narrow";
+    src: url("https://cdn.august.style/media/fonts/vista-sans-narrow/VistaSansNarOTCE-LightItalic.woff2") format("woff2");
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
